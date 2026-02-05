@@ -1,0 +1,116 @@
+*{
+    margin:0;
+}
+.nav{
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(120, 199, 56);
+    padding: 0px 20px;
+}
+.logo h1{
+    color: white;
+}
+.search input{
+    border: none;
+    border-radius: 10px;
+    padding: 7px;
+}
+.links{
+    width: 16%;
+    display: flex;
+    justify-content: space-between;
+}
+.links a{
+    text-decoration: none;
+    color: white;
+}
+.hero{
+    height: 500px;
+    background-image: url("https://treenewal.com/wp-content/uploads/2020/11/environmental_factors_affecting_trees.png");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.text h1{
+    color: white;
+}
+.text p{
+    color: white;
+    text-align: center;
+}
+.button button{
+    border: none;
+    border-radius: 10px;
+    padding: 7px;
+    margin: 7px;
+    font-size: 14px;
+    padding: 10px;
+}
+
+.button button:hover{
+    background-color: green;
+    color: white;
+}
+.com{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 10px;
+}
+.head{
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.com p{
+    text-align: justify;
+}
+.cards{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0px 20px;
+}
+.card{
+    height: 300px;
+    width: 20%;
+    border-radius: 20px;
+    box-shadow: 3px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+}
+.card img{
+    height: 120px;
+    width: 50%;
+    border-radius: 50%;
+    box-shadow: 3px;
+}
+.card p{
+    text-align: justify;
+    padding: 10px;
+}
+.footer{
+    height: 40px;
+    background-color: rgb(67, 179, 15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin-top: 20px;
+}
