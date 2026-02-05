@@ -19,7 +19,7 @@
         <input type="submit" value="Log in">
     </fieldset>
     </form>
-
+    <br><br>
     <form action="">
         <fieldset>
         <legend>Registration</legend>
@@ -67,7 +67,16 @@
             <option value="Rangpur">Rangpur</option>
          </select>
         <br><br>
-        <input type="submit" value="Log in">
+        <label for="iq">IQ</label>
+        <input type="range" name="iq" id="iq" min="0" max="200" step="5">
+        <br><br>
+        <label for="fcolor">Favorite Color</label>
+        <input type="color" name="fcolor" id="fcolor">
+        <br><br>
+        <label for="cv"></label>
+        <input type="file" name="cv" id="cv">
+        <br><br>
+        <input type="submit" value="Register">
     </fieldset>
     </form>
 </body>
